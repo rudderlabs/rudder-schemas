@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/go-playground/validator/v10 v10.30.5
-	github.com/rudderlabs/rudder-go-kit v0.86.1
+	github.com/rudderlabs/rudder-go-kit v0.87.0
 	github.com/samber/lo v1.53.0
 	github.com/stretchr/testify v1.12.1
 )
