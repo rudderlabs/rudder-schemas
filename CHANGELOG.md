@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.12.2](https://github.com/rudderlabs/rudder-schemas/compare/v0.12.1...v0.12.2) (2026-12-07)
+
+
+### Miscellaneous
+
+* add dependabot cooldown ([#255](https://github.com/rudderlabs/rudder-schemas/issues/255)) ([6559241](https://github.com/rudderlabs/rudder-schemas/commit/6559241eec97b472f321b3a1004e46b58b89dcde))
+* bump rudder-go-kit to v0.86.1 ([#253](https://github.com/rudderlabs/rudder-schemas/issues/253)) ([6762c23](https://github.com/rudderlabs/rudder-schemas/commit/6762c2310b492b61f6356388dea1ff99d149b86e))
+* **ci:** turn off the setup-go cache in tests and verify ([#258](https://github.com/rudderlabs/rudder-schemas/issues/258)) ([f272ee6](https://github.com/rudderlabs/rudder-schemas/commit/f272ee6e68922ac23ef2e41738bf190fe99393fc))
+
 ## [0.12.1](https://github.com/rudderlabs/rudder-schemas/compare/v0.12.0...v0.12.1) (2026-10-23)
 
 
