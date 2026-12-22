@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.12.2](https://github.com/rudderlabs/rudder-schemas/compare/v0.12.1...v0.12.2) (2026-12-22)
+
+
+### Miscellaneous
+
+* add dependabot cooldown ([#255](https://github.com/rudderlabs/rudder-schemas/issues/255)) ([6559241](https://github.com/rudderlabs/rudder-schemas/commit/6559241eec97b472f321b3a1004e46b58b89dcde))
+* bump rudder-go-kit to v0.86.1 ([#253](https://github.com/rudderlabs/rudder-schemas/issues/253)) ([6762c23](https://github.com/rudderlabs/rudder-schemas/commit/6762c2310b492b61f6356388dea1ff99d149b86e))
+* bump rudder-go-kit to v0.91.0 ([#266](https://github.com/rudderlabs/rudder-schemas/issues/266)) ([f0bff8c](https://github.com/rudderlabs/rudder-schemas/commit/f0bff8cbb916ee8efd05981313f25df56a73af72))
+* **ci:** align go version, dependabot, and pr title workflow with standard-ci ([#263](https://github.com/rudderlabs/rudder-schemas/issues/263)) ([6e1daf8](https://github.com/rudderlabs/rudder-schemas/commit/6e1daf8d2a1c569706eb1578fdc3566d77bd8424))
+* **ci:** remove pr-description-enforcer workflow ([#262](https://github.com/rudderlabs/rudder-schemas/issues/262)) ([cb766e6](https://github.com/rudderlabs/rudder-schemas/commit/cb766e6f82d9e954bb0b68b84b4aa8980b8b09ed))
+* **ci:** turn off the setup-go cache in tests and verify ([#258](https://github.com/rudderlabs/rudder-schemas/issues/258)) ([f272ee6](https://github.com/rudderlabs/rudder-schemas/commit/f272ee6e68922ac23ef2e41738bf190fe99393fc))
+
 ## [0.12.1](https://github.com/rudderlabs/rudder-schemas/compare/v0.12.0...v0.12.1) (2026-10-23)
 
 
